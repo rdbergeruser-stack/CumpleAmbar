@@ -93,3 +93,16 @@ Actualizó `index.html` con:
 - Fondo violeta con destellos, notas musicales y estrellas decorativas, cinta lavanda con el nombre **Ambar**, título **¡Cumple Acuático! 8 Años**, fecha **Sábado 16 de Enero · De 13 a 16 hrs**, lugar **Piedra Libre Eventos (Pascual Palma 857, Paraná, Entre Ríos)** con link directo a Google Maps, y recordatorio **Traer toalla y traje de baño**.
 - Formulario de confirmación armonizado con la nueva paleta, manteniendo la conexión a Google Apps Script y el listado oculto.
 
+---
+
+## 7. Unificación sin scroll en celular y versión desktop (Opción 2)
+
+**Usuario:**
+Notó que en el celular había que scrollear para llegar al formulario, pidió pensar opciones compactas unificadas con vistas previas y eligió la **Opción 2** (una sola tarjeta 100% violeta estilo invitación interactiva), pidiendo también una versión similar para desktop.
+
+**Asistente:**
+Rediseñó `index.html` como una única tarjeta violeta interactiva:
+- **En celular:** todo entra en una sola pantalla sin scroll (cabecera compacta con cinta **Ambar**, **¡Cumple Acuático! 8 Años**, fecha, dirección clickeable a Google Maps y *"Traer toalla y traje de baño"*, seguida directo del formulario con contadores **Adultos / Niños** siempre en 2 columnas y campo opcional de nombres desplegable).
+- **En desktop (`>= 780px`):** la misma tarjeta violeta se expande en 2 columnas lado a lado (invitación a la izquierda, formulario a la derecha separados por una línea lavanda), también sin scroll.
+
+
