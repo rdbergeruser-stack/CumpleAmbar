@@ -79,3 +79,17 @@ Verificó que https://cumpleambar.vercel.app/ respondía `HTTP 200 OK`.
 
 **Asistente:**
 Creó este archivo (`CONVERSACION.md`) y lo subió al repositorio `rdbergeruser-stack/CumpleAmbar`.
+
+---
+
+## 6. Rediseño con la estética e información de la invitación
+
+**Usuario:**
+Compartió la invitación de Ámbar y un PDF con la paleta de colores y tipografías (`Bree Serif`, `Lilita One`, `Nunito Sans`, gama violeta/púrpura/lavanda/rosa lavanda) y pidió adaptar el sitio para que tenga la misma estética y la misma información.
+
+**Asistente:**
+Actualizó `index.html` con:
+- Tipografías de Google Fonts (`Bree Serif` para "Ambar", `Lilita One` para títulos/encabezados y `Nunito Sans` para textos y controles) y la paleta exacta del PDF (`#55197F`, `#4C1175`, `#843998`, `#F9BDF1`, `#C391CD`, `#B067AD`, `#D6BFE3`, `#FCFAFC`).
+- Fondo violeta con destellos, notas musicales y estrellas decorativas, cinta lavanda con el nombre **Ambar**, título **¡Cumple Acuático! 8 Años**, fecha **Sábado 16 de Enero · De 13 a 16 hrs**, lugar **Piedra Libre Eventos (Pascual Palma 857, Paraná, Entre Ríos)** con link directo a Google Maps, y recordatorio **Traer toalla y traje de baño**.
+- Formulario de confirmación armonizado con la nueva paleta, manteniendo la conexión a Google Apps Script y el listado oculto.
+
