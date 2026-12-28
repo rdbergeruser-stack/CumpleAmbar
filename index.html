@@ -6,7 +6,7 @@
   <title>Ambar — ¡Cumple Acuático! 8 Años</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Lilita+One&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Lilita+One&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
       --violeta-principal: #55197F;
@@ -159,98 +159,252 @@
       z-index: 1;
       text-align: center;
       display: grid;
-      gap: 0.45rem;
+      gap: 0.7rem;
       justify-items: center;
     }
 
-    .ribbon {
-      display: inline-block;
-      padding: 0.14rem 1.75rem 0.24rem;
-      background: linear-gradient(180deg, #F9BDF1 0%, #D6BFE3 55%, #C391CD 100%);
-      border-radius: 14px;
-      box-shadow: 0 6px 16px rgba(38, 6, 62, 0.42);
-      transform: rotate(-1.2deg);
-    }
-
-    .ribbon h1 {
-      margin: 0;
-      font-family: "Bree Serif", Georgia, serif;
-      font-size: clamp(1.9rem, 8vw, 2.35rem);
-      font-weight: 400;
-      line-height: 1.05;
-      color: var(--violeta-principal);
-      text-shadow:
-        -1.5px -1.5px 0 var(--blanco),
-         1.5px -1.5px 0 var(--blanco),
-        -1.5px  1.5px 0 var(--blanco),
-         1.5px  1.5px 0 var(--blanco),
-         0px  3px 6px rgba(76, 17, 117, 0.35);
-    }
-
-    .title-line {
+    /* Cinta 3D curva con nombre Ambar */
+    .ribbon-wrap {
+      position: relative;
+      width: min(100%, 320px);
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 0.45rem;
-      flex-wrap: wrap;
+      margin-bottom: -0.15rem;
+    }
+
+    .ribbon-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 8px 14px rgba(32, 4, 54, 0.52));
+    }
+
+    .ribbon-name {
+      position: absolute;
+      inset: 0;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding-bottom: 0.25rem;
+      font-family: "Caprasimo", Georgia, serif;
+      font-size: clamp(2.15rem, 9.5vw, 2.75rem);
+      font-weight: 400;
+      letter-spacing: 0.015em;
+      line-height: 1;
+      color: #53137F;
+      paint-order: stroke fill;
+      -webkit-text-stroke: 6px var(--blanco);
+      filter: drop-shadow(0 4px 5px rgba(56, 9, 89, 0.52));
+      transform: rotate(-1deg);
+    }
+
+    /* Lockup ¡CUMPLE ACUÁTICO! | 8 AÑOS */
+    .hero-lockup {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.65rem;
+      width: 100%;
     }
 
     .event-title {
       font-family: "Lilita One", cursive, sans-serif;
-      font-size: clamp(1.22rem, 5vw, 1.48rem);
+      font-size: clamp(1.18rem, 5.2vw, 1.48rem);
+      line-height: 0.98;
       letter-spacing: 0.02em;
       color: var(--blanco);
       text-transform: uppercase;
-      text-shadow: 0 2px 0 rgba(76, 17, 117, 0.75);
+      text-align: right;
+      text-shadow: 0 3px 0 rgba(56, 9, 89, 0.72);
     }
 
-    .age-pill {
+    .hero-sep {
+      width: 2.5px;
+      height: 3.1rem;
+      border-radius: 999px;
+      background: linear-gradient(180deg, rgba(252, 250, 252, 0.25), var(--blanco) 50%, rgba(252, 250, 252, 0.25));
+      flex-shrink: 0;
+    }
+
+    .age-lockup {
       display: inline-flex;
       align-items: center;
-      gap: 0.22rem;
-      padding: 0.12rem 0.65rem;
-      border-radius: 999px;
-      background: linear-gradient(135deg, #F9BDF1 0%, #B067AD 100%);
-      border: 1.5px solid var(--blanco);
+      flex-shrink: 0;
+    }
+
+    .bubble-eight {
+      width: 50px;
+      height: 60px;
+      position: relative;
+      z-index: 2;
+      filter: drop-shadow(0 5px 10px rgba(42, 6, 68, 0.5));
+    }
+
+    .age-anos-pill {
+      position: relative;
+      z-index: 1;
+      margin-left: -10px;
+      padding: 0.32rem 0.78rem 0.32rem 1rem;
+      border-radius: 0 14px 14px 0;
+      background: linear-gradient(180deg, #B569D9 0%, #8638AC 100%);
+      border: 2px solid rgba(249, 189, 241, 0.85);
+      border-left: none;
       font-family: "Lilita One", cursive, sans-serif;
       font-size: 1.05rem;
-      color: var(--violeta-profundo);
-      text-transform: uppercase;
-      box-shadow: 0 3px 10px rgba(38, 6, 62, 0.35);
-    }
-
-    .details-strip {
-      display: grid;
-      gap: 0.28rem;
-      font-size: 0.88rem;
-      font-weight: 700;
+      letter-spacing: 0.04em;
       color: var(--blanco);
-      width: 100%;
+      text-transform: uppercase;
+      text-shadow: 0 2px 0 rgba(62, 12, 96, 0.6);
+      box-shadow: 0 5px 12px rgba(34, 4, 58, 0.42);
     }
 
-    .detail-row {
+    /* Bloque de fecha estilo insignia: SÁBADO | ENERO 16 | DE 13 A 16 HRS */
+    .date-badge {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 0.45rem;
+      width: 100%;
+      margin-top: 0.1rem;
+    }
+
+    .date-side {
+      font-family: "Lilita One", cursive, sans-serif;
+      font-size: clamp(0.76rem, 3.3vw, 0.96rem);
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--blanco);
+      padding: 0.32rem 0.1rem;
+      border-top: 2px solid rgba(249, 189, 241, 0.7);
+      border-bottom: 2px solid rgba(249, 189, 241, 0.7);
+      text-shadow: 0 2px 0 rgba(56, 9, 89, 0.65);
+      white-space: nowrap;
+    }
+
+    .date-center {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+    }
+
+    .date-month {
+      font-family: "Lilita One", cursive, sans-serif;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--blanco);
+      margin-bottom: -0.22rem;
+      position: relative;
+      z-index: 2;
+      text-shadow:
+        0 2px 4px rgba(56, 9, 89, 0.85),
+        0 0 8px rgba(249, 189, 241, 0.45);
+    }
+
+    .date-day-circle {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 28%, #F9BDF1 0%, #C78CE0 62%, #A665C4 100%);
+      border: 2px solid rgba(252, 250, 252, 0.78);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Lilita One", cursive, sans-serif;
+      font-size: 1.85rem;
+      line-height: 1;
+      color: var(--blanco);
+      text-shadow: 0 2px 4px rgba(68, 12, 104, 0.62);
+      box-shadow:
+        0 6px 14px rgba(32, 4, 54, 0.42),
+        inset 0 2px 4px rgba(255, 255, 255, 0.45);
+    }
+
+    /* Botón / tarjeta de lugar "Cómo llegar" */
+    .venue-card {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem;
+      padding: 0.58rem 0.78rem;
+      border-radius: 14px;
+      background: rgba(56, 11, 90, 0.58);
+      border: 1.5px solid rgba(249, 189, 241, 0.55);
+      color: var(--blanco);
+      text-decoration: none;
+      text-align: left;
+      transition: transform 0.12s, background 0.15s, border-color 0.15s, box-shadow 0.15s;
+      box-shadow: 0 4px 12px rgba(24, 3, 40, 0.28);
+    }
+
+    .venue-card:hover {
+      background: rgba(85, 25, 127, 0.78);
+      border-color: var(--rosa-lavanda);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(24, 3, 40, 0.42);
+    }
+
+    .venue-left {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      min-width: 0;
+    }
+
+    .venue-pin {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #F9BDF1 0%, #B067AD 100%);
+      color: var(--violeta-profundo);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.35rem;
-      flex-wrap: wrap;
+      flex-shrink: 0;
+      box-shadow: 0 3px 8px rgba(32, 4, 54, 0.35);
     }
 
-    .map-link {
+    .venue-text {
+      display: grid;
+      gap: 0.05rem;
+      min-width: 0;
+    }
+
+    .venue-name {
+      font-family: "Lilita One", cursive, sans-serif;
+      font-size: 0.92rem;
+      letter-spacing: 0.02em;
+      color: var(--blanco);
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .venue-addr {
+      font-size: 0.76rem;
+      font-weight: 700;
       color: var(--lila-claro);
-      text-decoration: underline;
-      text-underline-offset: 2px;
-      text-decoration-color: rgba(249, 189, 241, 0.75);
-      transition: color 0.15s;
+      line-height: 1.2;
     }
 
-    .map-link:hover {
+    .venue-cta {
+      flex-shrink: 0;
+      padding: 0.24rem 0.52rem;
+      border-radius: 999px;
+      background: rgba(249, 189, 241, 0.2);
+      border: 1px solid rgba(249, 189, 241, 0.65);
+      font-size: 0.72rem;
+      font-weight: 800;
       color: var(--rosa-lavanda);
+      white-space: nowrap;
     }
 
     .bring-pill {
       display: inline-block;
-      margin-top: 0.12rem;
+      margin-top: 0.05rem;
       padding: 0.28rem 0.85rem;
       border-radius: 999px;
       background: rgba(76, 17, 117, 0.62);
@@ -260,6 +414,16 @@
       letter-spacing: 0.03em;
       color: var(--rosa-lavanda);
       text-transform: uppercase;
+    }
+
+    /* Canvas confetti */
+    #confettiCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 999;
     }
 
     /* Separador brillante */
@@ -550,40 +714,66 @@
       }
 
       .invite-info {
-        gap: 0.85rem;
+        gap: 0.95rem;
         padding: 0.5rem 0.25rem;
       }
 
-      .ribbon {
-        padding: 0.28rem 2.3rem 0.38rem;
+      .ribbon-wrap {
+        width: 100%;
+        max-width: 350px;
       }
 
-      .ribbon h1 {
-        font-size: 3rem;
-      }
-
-      .title-line {
-        flex-direction: column;
-        gap: 0.45rem;
+      .ribbon-name {
+        font-size: 3.15rem;
+        -webkit-text-stroke: 7px var(--blanco);
       }
 
       .event-title {
-        font-size: 1.85rem;
+        font-size: 1.62rem;
       }
 
-      .age-pill {
-        font-size: 1.25rem;
-        padding: 0.18rem 0.9rem;
+      .hero-sep {
+        height: 3.6rem;
       }
 
-      .details-strip {
-        gap: 0.5rem;
-        font-size: 0.98rem;
-        margin-top: 0.25rem;
+      .bubble-eight {
+        width: 58px;
+        height: 70px;
+      }
+
+      .age-anos-pill {
+        font-size: 1.2rem;
+        padding: 0.38rem 0.95rem 0.38rem 1.15rem;
+      }
+
+      .date-side {
+        font-size: 1.04rem;
+      }
+
+      .date-month {
+        font-size: 0.9rem;
+      }
+
+      .date-day-circle {
+        width: 66px;
+        height: 66px;
+        font-size: 2.15rem;
+      }
+
+      .venue-card {
+        padding: 0.72rem 0.9rem;
+      }
+
+      .venue-name {
+        font-size: 1.04rem;
+      }
+
+      .venue-addr {
+        font-size: 0.84rem;
       }
 
       .bring-pill {
-        margin-top: 0.35rem;
+        margin-top: 0.15rem;
         padding: 0.42rem 1.15rem;
         font-size: 0.98rem;
       }
@@ -624,6 +814,7 @@
 </head>
 <body>
   <div class="sparkle-layer" aria-hidden="true"></div>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
 
   <main class="wrapper">
     <div id="modeBanner" class="banner hidden">
@@ -654,29 +845,108 @@
 
       <!-- Info de la invitación -->
       <header class="invite-info">
-        <div class="ribbon">
-          <h1>Ambar</h1>
+        <!-- Cinta 3D curva con nombre Ambar -->
+        <div class="ribbon-wrap">
+          <svg class="ribbon-svg" viewBox="0 0 360 108" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="ribbonMain" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#FCE0FB"/>
+                <stop offset="45%" stop-color="#E7B7F5"/>
+                <stop offset="100%" stop-color="#B976D6"/>
+              </linearGradient>
+              <linearGradient id="ribbonTail" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#D9A3EC"/>
+                <stop offset="100%" stop-color="#9A53BA"/>
+              </linearGradient>
+              <linearGradient id="ribbonShine" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.62"/>
+                <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <!-- Colita izquierda -->
+            <path d="M56 38 L8 30 L28 54 L14 82 L68 78 Z" fill="url(#ribbonTail)"/>
+            <path d="M56 76 L68 78 L66 64 Z" fill="#6F2B91" opacity="0.6"/>
+            <!-- Colita derecha -->
+            <path d="M304 38 L352 30 L332 54 L346 82 L292 78 Z" fill="url(#ribbonTail)"/>
+            <path d="M304 76 L292 78 L294 64 Z" fill="#6F2B91" opacity="0.6"/>
+            <!-- Banda curva principal -->
+            <path d="M46 24 Q180 4 314 24 L302 82 Q180 102 58 82 Z" fill="url(#ribbonMain)" stroke="rgba(255,255,255,0.55)" stroke-width="1.5"/>
+            <!-- Brillo superior -->
+            <path d="M52 28 Q180 10 308 28 L304 42 Q180 26 56 42 Z" fill="url(#ribbonShine)"/>
+          </svg>
+          <h1 class="ribbon-name">Ambar</h1>
         </div>
 
-        <div class="title-line">
-          <span class="event-title">¡Cumple Acuático!</span>
-          <span class="age-pill">8 Años</span>
-        </div>
-
-        <div class="details-strip">
-          <div class="detail-row">📅 Sábado 16 de Enero · De 13 a 16 hrs</div>
-          <div class="detail-row">
-            📍
-            <a
-              class="map-link"
-              href="https://www.google.com/maps/search/?api=1&query=Piedra+Libre+Eventos+Pascual+Palma+857+Parana+Entre+Rios"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Piedra Libre Eventos · Pascual Palma 857, Paraná
-            </a>
+        <!-- Lockup ¡CUMPLE ACUÁTICO! | 8 AÑOS -->
+        <div class="hero-lockup">
+          <div class="event-title">¡Cumple<br />Acuático!</div>
+          <div class="hero-sep" aria-hidden="true"></div>
+          <div class="age-lockup" aria-label="8 Años">
+            <svg class="bubble-eight" viewBox="0 0 84 102" fill="none" aria-hidden="true">
+              <defs>
+                <radialGradient id="eightGrad" cx="35%" cy="28%" r="72%">
+                  <stop offset="0%" stop-color="#FFE6FC"/>
+                  <stop offset="38%" stop-color="#F7A7F0"/>
+                  <stop offset="76%" stop-color="#C96AD8"/>
+                  <stop offset="100%" stop-color="#8C34B0"/>
+                </radialGradient>
+                <radialGradient id="eightHole" cx="50%" cy="50%" r="55%">
+                  <stop offset="0%" stop-color="#55197F"/>
+                  <stop offset="100%" stop-color="#8E38B5"/>
+                </radialGradient>
+              </defs>
+              <!-- Cuerpo globo 8 -->
+              <path
+                d="M42 6 C23 6 12 16 12 30 C12 39 17 45 24 49 C14 54 8 62 8 73 C8 88 22 97 42 97 C62 97 76 88 76 73 C76 62 70 54 60 49 C67 45 72 39 72 30 C72 16 61 6 42 6 Z"
+                fill="url(#eightGrad)"
+                stroke="#FCFAFC"
+                stroke-width="3.5"
+              />
+              <!-- Huecos del 8 -->
+              <ellipse cx="42" cy="30" rx="11" ry="9.5" fill="url(#eightHole)" stroke="#F9BDF1" stroke-width="2"/>
+              <ellipse cx="42" cy="71" rx="13.5" ry="11.5" fill="url(#eightHole)" stroke="#F9BDF1" stroke-width="2"/>
+              <!-- Brillos especulares estilo globo -->
+              <path d="M23 24 C24 15 32 12 39 12" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.88"/>
+              <circle cx="20" cy="33" r="2.6" fill="#FFFFFF" opacity="0.82"/>
+              <path d="M18 69 C18 59 25 55 32 54" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.82"/>
+              <path d="M62 76 C60 84 53 88 46 89" stroke="#FFD6FA" stroke-width="3" stroke-linecap="round" opacity="0.72"/>
+            </svg>
+            <span class="age-anos-pill">Años</span>
           </div>
         </div>
+
+        <!-- Fecha estilo insignia -->
+        <div class="date-badge" aria-label="Sábado 16 de Enero, de 13 a 16 horas">
+          <div class="date-side">Sábado</div>
+          <div class="date-center">
+            <span class="date-month">Enero</span>
+            <div class="date-day-circle">16</div>
+          </div>
+          <div class="date-side">De 13 a 16 hrs</div>
+        </div>
+
+        <!-- Tarjeta botón del lugar -->
+        <a
+          class="venue-card"
+          href="https://www.google.com/maps/search/?api=1&query=Piedra+Libre+Eventos+Pascual+Palma+857+Parana+Entre+Rios"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Ver cómo llegar a Piedra Libre Eventos, Pascual Palma 857, Paraná, Entre Ríos en Google Maps"
+        >
+          <div class="venue-left">
+            <span class="venue-pin" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                <path d="M12 21s7-6.2 7-11.5A7 7 0 1 0 5 9.5C5 14.8 12 21 12 21Z" fill="currentColor"/>
+                <circle cx="12" cy="9.5" r="2.6" fill="#FCFAFC"/>
+              </svg>
+            </span>
+            <span class="venue-text">
+              <span class="venue-name">Piedra Libre Eventos</span>
+              <span class="venue-addr">Pascual Palma 857, Paraná</span>
+            </span>
+          </div>
+          <span class="venue-cta">Cómo llegar ↗</span>
+        </a>
 
         <div class="bring-pill">Traer toalla y traje de baño</div>
       </header>
@@ -778,6 +1048,108 @@
     const thanksSummary = document.getElementById("thanksSummary");
     const otraBtn = document.getElementById("otraBtn");
     const modeBanner = document.getElementById("modeBanner");
+    const confettiCanvas = document.getElementById("confettiCanvas");
+
+    function lanzarConfetti() {
+      if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        return;
+      }
+      const ctx = confettiCanvas.getContext("2d");
+      if (!ctx) return;
+
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      confettiCanvas.width = Math.floor(w * dpr);
+      confettiCanvas.height = Math.floor(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const colores = ["#F9BDF1", "#FCFAFC", "#C391CD", "#7DD3FC", "#FDE047", "#E879F9"];
+      const particulas = [];
+      const cantidad = 85;
+      const origenX = w * 0.5;
+      const origenY = Math.min(h * 0.42, 340);
+
+      for (let i = 0; i < cantidad; i++) {
+        const angulo = -Math.PI * 0.9 + Math.random() * Math.PI * 0.8;
+        const velocidad = 5 + Math.random() * 9;
+        particulas.push({
+          x: origenX + (Math.random() - 0.5) * 80,
+          y: origenY + (Math.random() - 0.5) * 30,
+          vx: Math.cos(angulo) * velocidad + (Math.random() - 0.5) * 2.5,
+          vy: Math.sin(angulo) * velocidad - Math.random() * 3,
+          size: 5 + Math.random() * 6,
+          color: colores[i % colores.length],
+          shape: i % 3 === 0 ? "star" : i % 3 === 1 ? "rect" : "circle",
+          rot: Math.random() * Math.PI * 2,
+          vrot: (Math.random() - 0.5) * 0.24,
+          alpha: 1
+        });
+      }
+
+      function dibujarEstrella(cx, cy, r) {
+        ctx.beginPath();
+        for (let i = 0; i < 10; i++) {
+          const rad = i % 2 === 0 ? r : r * 0.45;
+          const a = (i * Math.PI) / 5 - Math.PI / 2;
+          const px = cx + Math.cos(a) * rad;
+          const py = cy + Math.sin(a) * rad;
+          if (i === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.closePath();
+        ctx.fill();
+      }
+
+      const inicio = performance.now();
+      const duracion = 2600;
+
+      function frame(ahora) {
+        const transcurrido = ahora - inicio;
+        ctx.clearRect(0, 0, w, h);
+
+        let activas = false;
+        for (const p of particulas) {
+          p.vy += 0.24;
+          p.vx *= 0.99;
+          p.x += p.vx;
+          p.y += p.vy;
+          p.rot += p.vrot;
+
+          if (transcurrido > duracion * 0.55) {
+            p.alpha = Math.max(0, 1 - (transcurrido - duracion * 0.55) / (duracion * 0.45));
+          }
+
+          if (p.alpha > 0.02 && p.y < h + 40) {
+            activas = true;
+            ctx.save();
+            ctx.globalAlpha = p.alpha;
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.rot);
+            ctx.fillStyle = p.color;
+
+            if (p.shape === "star") {
+              dibujarEstrella(0, 0, p.size * 0.72);
+            } else if (p.shape === "rect") {
+              ctx.fillRect(-p.size * 0.5, -p.size * 0.3, p.size, p.size * 0.55);
+            } else {
+              ctx.beginPath();
+              ctx.arc(0, 0, p.size * 0.4, 0, Math.PI * 2);
+              ctx.fill();
+            }
+            ctx.restore();
+          }
+        }
+
+        if (activas && transcurrido < duracion + 200) {
+          requestAnimationFrame(frame);
+        } else {
+          ctx.clearRect(0, 0, w, h);
+        }
+      }
+
+      requestAnimationFrame(frame);
+    }
 
     const usaGoogleSheets = GOOGLE_SCRIPT_URL.trim().length > 0;
     if (!usaGoogleSheets) {
@@ -906,6 +1278,7 @@
         form.classList.add("hidden");
         formTitle.classList.add("hidden");
         thanksView.classList.remove("hidden");
+        lanzarConfetti();
       } catch (err) {
         mostrarError("No se pudo enviar: " + err.message);
       } finally {
