@@ -558,17 +558,6 @@
       color: var(--violeta-principal);
     }
 
-    .total-bar {
-      background: rgba(249, 189, 241, 0.18);
-      color: var(--blanco);
-      border: 1px solid rgba(249, 189, 241, 0.45);
-      border-radius: 10px;
-      padding: 0.48rem 0.75rem;
-      font-size: 0.86rem;
-      font-weight: 700;
-      text-align: center;
-    }
-
     .optional-toggle {
       background: none;
       border: none;
@@ -993,8 +982,6 @@
             </div>
           </div>
 
-          <div id="totalBar" class="total-bar">Seleccioná la cantidad de adultos y niños</div>
-
           <button type="button" id="toggleDetalleBtn" class="optional-toggle">
             + Agregar nombres de quienes vienen (opcional)
           </button>
@@ -1041,7 +1028,6 @@
     const toggleDetalleBtn = document.getElementById("toggleDetalleBtn");
     const adultosVal = document.getElementById("adultosVal");
     const ninosVal = document.getElementById("ninosVal");
-    const totalBar = document.getElementById("totalBar");
     const errorMsg = document.getElementById("errorMsg");
     const submitBtn = document.getElementById("submitBtn");
     const thanksView = document.getElementById("thanksView");
@@ -1175,16 +1161,6 @@
         const val = estado[target];
         btn.disabled = (delta < 0 && val <= 0) || (delta > 0 && val >= MAX_PER_GROUP);
       });
-
-      const total = estado.adultos + estado.ninos;
-      if (total === 0) {
-        totalBar.textContent = "Seleccioná la cantidad de adultos y niños";
-      } else {
-        const partes = [];
-        if (estado.adultos > 0) partes.push(plural(estado.adultos, "adulto", "adultos"));
-        if (estado.ninos > 0) partes.push(plural(estado.ninos, "niño", "niños"));
-        totalBar.textContent = `Total: ${plural(total, "persona", "personas")} (${partes.join(" y ")})`;
-      }
     }
 
     function mostrarError(texto) {
